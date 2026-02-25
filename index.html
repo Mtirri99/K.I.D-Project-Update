@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Inline CSS & Internal CSS</title>
+
+        <style>
+            body{
+                height: 80vh;
+                background-image: url("Pisces.png");
+                color: red;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            nav ul{
+                display: flex;
+                flex-direction: row;
+                gap: 5px;
+                justify-content: space-between;
+            }
+            .content{
+                position: relative;
+                left: 30%;
+                top: 45%;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li><b><a href="#about" target="_blank">About</a></b></li>
+                <li><b><a href="#education" target="_blank">Education</a></b></li>
+                <li><b><a href="#skills" target="_blank">Skills</a></b></li>
+                <li><b><a href="#contact" target="_blank">Contact</a></b></li>
+                <li><b><a href="#gallery.html" target="_blank">Gallery</a></b></li>
+            </ul>
+        </nav>
+         <header>
+            <h1>This is the portfolio of Theo Silolo</h1>
+        </header>
+        <main>
+            <div class="image">
+                <img src="Me.png" alt="image" width="140" height="140">
+            </div>
+            <section id="about">
+                <div class="about-description">
+                 <h2 style="color: blue">About</h2>
+                 <p>Hello, my name is <i><b>Theo Silolo</b></i>. I am 27 years of age. I'm from Gqeberha formerly known as Port Elizabeth and I reside in a area formally address as Schaudeville. I am currently enrolled in IT and will be completing the course in a duration of 1 year. I will be partaking in this study at <a href="https://do4sa.org/" target="blank"> Do4SA</a>. I am qualified in the Hospitality sector.</p>
+                </div>
+                <div class="content">
+                    <h2 style="color: blue">Example</h2>
+                    <p>Why is it that the most easiset things are complicated after understanding and not before explanation?</p>
+                        
+                    <h2 style="color:blue">Inline CSS</h2>
+                    <p>We use the style attributes.</p>
+                    <p>Style attributes are always placed within the start tags.</p>
+
+                    <h2 style="color:blue">Internal CSS</h2>
+                    <p>We use the style element.</p>
+                    <p>Style is applied using style element on the head section.</p>
+                </div>
+            </section>
+            <section id="education">
+                <div class="education-description">
+                    <h2 style="color: blue">Education</h2>
+                    <p>The following infomation is regards to the matter of subjects completion: Grade 12(Matric)</p>
+
+                    <ol>
+                        <li>English Home Language</li>
+                        <li>Afrikaans First Additional Language</li>
+                        <li>Mathematics</li>
+                        <li>Life Orientation</li>
+                        <li>Life Science</li>
+                        <li>Computer Application Technology</li>
+                        <li>Hospitality Studies</li>
+                    </ol>
+
+                    <p><u><b>PASSED.</b></u></p>
+
+                    <h3 style="color: blue">Table for subjects</h3>
+                    <p>#</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="left">Subjects</th>
+                                <th>Grades in %</th>
+                                <th>Levels</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="left">English</td>
+                                <td>85%</td>
+                                <td><b>7</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Afrikaans</td>
+                                <td>71%</td>
+                                <td><b>6</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Mathematics</td>
+                                <td>63%</td>
+                                <td><b>5</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Life Orientation</td>
+                                <td>93%</td>
+                                <td><b>7</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Life Science</td>
+                                <td>55%</td>
+                                <td><b>4</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Computer Application Technology</td>
+                                <td>45%</td>
+                                <td><b>3</b></td>
+                        </tr>
+                        <tr>
+                                <td class="left">Hospitality Studies</td>
+                                <td>69%</td>
+                                <td><b>5</b></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="skills">
+                <div class="skills-description">
+                    <h2 style="color: blue">Skills</h2>
+                    <p>Hobbies I love partaking in:</p>
+                    
+                    <ul>
+                        <li>Football</li>
+                        <li>Swimming</li>
+                        <li>Cricket</li>
+                        <li>Music</li>
+                        <li>Writing</li>
+                        <li>Gaming</li>
+                        <li>Reading</li>
+                        <li>Running</li>
+                        <li>Outdoor activities</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="contact">
+                <div class="contact-description">
+                    <h2 style="color: blue">Contact</h2>
+                    <p>For more information here are means for contacts:</p>
+                    
+                    <p>
+                        041 484 7097<br>
+                        060 502 6955<br>
+                        theosilolo@gmail.com
+                    </p>
+                    <a href="https://linkedin.com/in/theodore-silolo-76a2753b0" target="blank"><b>LinkedIn</b></a>
+                </div>
+            </section>
+        </main>
+    </body>
+    </html>
